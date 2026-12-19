@@ -4,6 +4,7 @@ source 'https://rubygems.org'
 
 # needed for Jekyll
 gem 'jekyll'
+gem 'bigdecimal'
 gem 'webrick'
 gem 'logger'
 gem 'base64'
