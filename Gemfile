@@ -3,6 +3,7 @@
 source 'https://rubygems.org'
 
 # needed for Jekyll
+gem 'bigdecimal'
 gem 'jekyll'
 gem 'webrick'
 gem 'logger'
